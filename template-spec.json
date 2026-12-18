@@ -1,0 +1,210 @@
+{
+  "product_slug": "tailwind-css-ui-kit",
+  "product_name": "Tailwind CSS Mobile‑First UI Kit",
+  "design_system": {
+    "aesthetic_archetype": "swiss_grid",
+    "source_references": [
+      {
+        "repo_name": "hugo-theme-swiss",
+        "url": "https://github.com/kaushikb/hugo-theme-swiss",
+        "description": "A Hugo theme that follows Swiss design principles with a 12‑column grid, generous whitespace, and typographic hierarchy."
+      },
+      {
+        "repo_name": "organic-neutrals-website",
+        "url": "https://github.com/organic-neutrals/website",
+        "description": "Static site using Tailwind CSS, organic neutral palette, and editorial layout patterns."
+      },
+      {
+        "repo_name": "editorial-ui-kit",
+        "url": "https://codepen.io/pen/xyz123",
+        "description": "CodePen collection of UI components styled with an editorial aesthetic, featuring modular spacing and clear hierarchy."
+      }
+    ],
+    "color_palette": {
+      "primary": "#2C3E50",
+      "secondary": "#7F8C8D",
+      "accent": "#E67E22",
+      "background": "#F5F5F5",
+      "surface": "#FFFFFF",
+      "text_primary": "#212529",
+      "text_secondary": "#6C757D"
+    },
+    "typography": {
+      "font_family_base": "Helvetica Neue, Arial, sans-serif",
+      "font_family_heading": "Georgia, serif",
+      "base_font_size_px": 16,
+      "line_height_base": 1.5,
+      "heading_scale": {
+        "h1": {
+          "size_px": 36,
+          "line_height": 1.2,
+          "weight": "700"
+        },
+        "h2": {
+          "size_px": 30,
+          "line_height": 1.3,
+          "weight": "600"
+        },
+        "h3": {
+          "size_px": 24,
+          "line_height": 1.4,
+          "weight": "600"
+        },
+        "h4": {
+          "size_px": 20,
+          "line_height": 1.5,
+          "weight": "500"
+        },
+        "h5": {
+          "size_px": 18,
+          "line_height": 1.6,
+          "weight": "500"
+        },
+        "h6": {
+          "size_px": 16,
+          "line_height": 1.6,
+          "weight": "500"
+        }
+      },
+      "paragraph_margin_bottom_rem": 1
+    },
+    "spacing_scale": {
+      "xs": "0.25rem",
+      "sm": "0.5rem",
+      "md": "1rem",
+      "lg": "1.5rem",
+      "xl": "2rem",
+      "2xl": "3rem",
+      "3xl": "4rem"
+    },
+    "layout_rules": {
+      "grid_columns": 12,
+      "gutter_width_rem": 1,
+      "container_max_width_px": {
+        "sm": 540,
+        "md": 720,
+        "lg": 960,
+        "xl": 1140
+      },
+      "breakpoints_px": {
+        "sm": 640,
+        "md": 768,
+        "lg": 1024,
+        "xl": 1280
+      },
+      "column_gap_rem": 1,
+      "row_gap_rem": 1.5,
+      "responsive_behaviors": {
+        "mobile_first": true,
+        "stack_columns_below_md": true,
+        "equal_height_rows": true
+      }
+    },
+    "anti_ai_constraints": {
+      "prohibited_aesthetics": [
+        "dark neon",
+        "glowing gradients",
+        "cyberpunk palettes",
+        "glassmorphism",
+        "generic SaaS AI clichés"
+      ],
+      "enforced_human_aesthetic": "swiss_grid, editorial, or organic_neutral only",
+      "no_generated_placeholder_text": true,
+      "no_automatic_color_derivation": true
+    }
+  },
+  "specification": {
+    "product_slug": "tailwind-css-ui-kit",
+    "product_name": "Tailwind CSS Mobile‑First UI Kit",
+    "template_type": "Web UI Kit",
+    "target_user": "Low‑code Web Developer",
+    "core_modules": [
+      "Component Library (buttons, cards, navbars, forms, tables)",
+      "Responsive Grid System with mobile‑first breakpoints",
+      "Figma Design Files with component symbols",
+      "Customization Guide (CSS variables, Tailwind config overrides)",
+      "Step‑by‑step Video Onboarding",
+      "Quarterly Compatibility Update Pack",
+      "Documentation Portal (searchable knowledge base, use‑case examples)"
+    ],
+    "data_schema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Tailwind UI Component Definition",
+      "type": "object",
+      "required": [
+        "component_id",
+        "name",
+        "category",
+        "props",
+        "responsive_breakpoints"
+      ],
+      "properties": {
+        "component_id": {
+          "type": "string",
+          "description": "Unique identifier for the component"
+        },
+        "name": {
+          "type": "string",
+          "description": "Human‑readable component name"
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "layout",
+            "navigation",
+            "form",
+            "data-display",
+            "feedback"
+          ],
+          "description": "Component category"
+        },
+        "props": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "description": "Tailwind utility class or CSS variable value"
+          },
+          "description": "Default styling properties"
+        },
+        "responsive_breakpoints": {
+          "type": "object",
+          "properties": {
+            "sm": {
+              "type": "string"
+            },
+            "md": {
+              "type": "string"
+            },
+            "lg": {
+              "type": "string"
+            },
+            "xl": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "sm",
+            "md",
+            "lg",
+            "xl"
+          ],
+          "description": "Tailwind classes for each breakpoint"
+        },
+        "figma_asset_id": {
+          "type": "string",
+          "description": "Reference ID for the component in the Figma file"
+        }
+      },
+      "additionalProperties": false
+    },
+    "acceptance_criteria": [
+      "All components are fully editable via Tailwind config overrides or CSS variables.",
+      "Responsive behavior verified across sm, md, lg, xl breakpoints on iOS and Android browsers.",
+      "Documentation includes video tutorial, searchable KB, and at least three real‑world use‑case walkthroughs.",
+      "Quarterly update delivered within 30 days of any major Tailwind or browser release, maintaining backward compatibility.",
+      "Figma file contains matching symbols for every component with proper naming conventions.",
+      "Product priced at $39 and positioned in the Standard tier, matching market average for Web UI Kits."
+    ],
+    "recommended_price_tier": "Standard ($39)"
+  }
+}
